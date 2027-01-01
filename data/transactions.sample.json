@@ -1,0 +1,137 @@
+[
+  {
+    "transaction_id": 2987001,
+    "transaction_time": "2027-01-02T09:02:14",
+    "transaction_amt": 29.0,
+    "product_cd": "W",
+    "card4": "visa",
+    "card6": "debit",
+    "p_emaildomain": "gmail.com",
+    "r_emaildomain": null,
+    "identity": null,
+    "identity_missing": true,
+    "score_full": null,
+    "score_no_identity": 12,
+    "score": 12,
+    "risk_level": "Low",
+    "recommended_action": "Allow",
+    "signals": [
+      { "name": "Transaction pattern", "value": 0.15 },
+      { "name": "Card type", "value": 0.1 },
+      { "name": "Identity missing", "value": 0.2 }
+    ],
+    "model_version": "demo-no-identity-v1",
+    "status": "Pending",
+    "is_fraud": 0
+  },
+  {
+    "transaction_id": 2987002,
+    "transaction_time": "2027-01-02T09:17:40",
+    "transaction_amt": 59.0,
+    "product_cd": "W",
+    "card4": "mastercard",
+    "card6": "debit",
+    "p_emaildomain": "yahoo.com",
+    "r_emaildomain": null,
+    "identity": {
+      "device_type": "desktop",
+      "device_info": "Windows",
+      "os": "Windows 10",
+      "browser": "chrome 120.0"
+    },
+    "identity_missing": false,
+    "score_full": 8,
+    "score_no_identity": 14,
+    "score": 8,
+    "risk_level": "Low",
+    "recommended_action": "Allow",
+    "signals": [
+      { "name": "Transaction pattern", "value": 0.12 },
+      { "name": "Device signals", "value": 0.05 },
+      { "name": "Email domain", "value": 0.08 }
+    ],
+    "model_version": "demo-full-v1",
+    "status": "Pending",
+    "is_fraud": 0
+  },
+  {
+    "transaction_id": 2987003,
+    "transaction_time": "2027-01-02T10:05:51",
+    "transaction_amt": 117.5,
+    "product_cd": "R",
+    "card4": "visa",
+    "card6": "credit",
+    "p_emaildomain": "hotmail.com",
+    "r_emaildomain": "hotmail.com",
+    "identity": null,
+    "identity_missing": true,
+    "score_full": null,
+    "score_no_identity": 64,
+    "score": 64,
+    "risk_level": "Medium",
+    "recommended_action": "Verify",
+    "signals": [
+      { "name": "Transaction pattern", "value": 0.55 },
+      { "name": "Card type", "value": 0.5 },
+      { "name": "Identity missing", "value": 0.45 }
+    ],
+    "model_version": "demo-no-identity-v1",
+    "status": "Pending",
+    "is_fraud": 0
+  },
+  {
+    "transaction_id": 2987004,
+    "transaction_time": "2027-01-02T10:15:06",
+    "transaction_amt": 185.0,
+    "product_cd": "C",
+    "card4": "visa",
+    "card6": "credit",
+    "p_emaildomain": "anonymous.com",
+    "r_emaildomain": "gmail.com",
+    "identity": null,
+    "identity_missing": true,
+    "score_full": null,
+    "score_no_identity": 79,
+    "score": 79,
+    "risk_level": "Medium",
+    "recommended_action": "Verify",
+    "signals": [
+      { "name": "Transaction pattern", "value": 0.78 },
+      { "name": "Email mismatch", "value": 0.6 },
+      { "name": "Identity missing", "value": 0.45 }
+    ],
+    "model_version": "demo-no-identity-v1",
+    "status": "Pending",
+    "is_fraud": 0
+  },
+  {
+    "transaction_id": 2987005,
+    "transaction_time": "2027-01-02T10:32:27",
+    "transaction_amt": 449.99,
+    "product_cd": "C",
+    "card4": "mastercard",
+    "card6": "credit",
+    "p_emaildomain": "protonmail.com",
+    "r_emaildomain": "outlook.com",
+    "identity": {
+      "device_type": "mobile",
+      "device_info": "SM-G960U",
+      "os": "Android 8.0.0",
+      "browser": "chrome 63.0 for android"
+    },
+    "identity_missing": false,
+    "score_full": 91,
+    "score_no_identity": 83,
+    "score": 91,
+    "risk_level": "High",
+    "recommended_action": "Review",
+    "signals": [
+      { "name": "Transaction pattern", "value": 0.82 },
+      { "name": "Device signals", "value": 0.74 },
+      { "name": "Email mismatch", "value": 0.66 }
+    ],
+    "model_version": "demo-full-v1",
+    "status": "Pending",
+    "is_fraud": 1
+  }
+]
