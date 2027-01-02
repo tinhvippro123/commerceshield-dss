@@ -38,7 +38,7 @@ commerceshield-dss/
 | Web | React, Vite, TypeScript, ECharts |
 | Mobile | React Native, Expo, TypeScript |
 | Diagrams | draw.io |
-| Task board | [Trello – CommerceShield Nhóm 4](https://trello.com/b/QIA8fUC3/commerceshield-nh%C3%B3m-4) |
+| Task board | Trello |
 
 ## Team
 

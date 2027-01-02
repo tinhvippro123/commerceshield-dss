@@ -1,28 +1,40 @@
-# mobile
+# mobile – CommerceShield Mobile Risk Review
 
-Mobile app – React Native + Expo + TypeScript. UI in English.
+Mobile scaffold built with **React Native + Expo + TypeScript + React Navigation**.
+UI language: **100% English**.
 
-## Create the project (first time, run from the repo root)
+## Run locally on your phone
+
+1. Install **Expo Go** from App Store / Google Play on your phone (connect phone and laptop to the same Wi-Fi).
+2. Run:
 
 ```bash
-npx create-expo-app@latest mobile --template blank-typescript
-# if it refuses because the folder is not empty, move this README out, create the app, then move it back
 cd mobile
-npx expo install @react-navigation/native @react-navigation/bottom-tabs @react-navigation/native-stack react-native-screens react-native-safe-area-context
+npm install
 npx expo start
 ```
 
-Install **Expo Go** on your phone and scan the QR code to run the app.
+3. Scan the QR code shown in the terminal.
 
-## Screens
+Typecheck before pushing:
 
-| Screen | Priority |
+```bash
+npm run typecheck
+```
+
+## Project layout (edit only your assigned screen file to avoid Git conflicts)
+
+| File | Purpose / Trello Card |
 |---|---|
-| Home | core |
-| Case Review | core |
-| Login | |
-| Cases | |
-| Replay | |
-| Profile | |
+| `src/types/transaction.ts` | Shared TypeScript types matching `../data/transactions.sample.json` |
+| `src/context/AppContext.tsx` | Shared state: transactions, thresholds (`60`/`80`), mobile decisions, role (`Analyst`/`Viewer`), `resetDemo()` |
+| `src/navigation/AppNavigator.tsx` | Bottom Tabs (`Home`, `Cases`, `Replay`, `Profile`) + Stack (`Login`, `CaseReview`) |
+| `src/components/` | Reusable `MobileHeader` (with **`DEMO`** badge), `RiskBadge`, `ScoreHeaderCard`, `SignalRow` |
+| `src/screens/HomeScreen.tsx` | **Màn hình Mobile: Home (Checkout review)** |
+| `src/screens/CaseReviewScreen.tsx` | **Màn hình Mobile: Case Review** |
+| `src/screens/LoginScreen.tsx` | **Màn hình Mobile: Login** |
+| `src/screens/CasesScreen.tsx` | **Màn hình Mobile: Cases** |
+| `src/screens/ReplayScreen.tsx` | **Màn hình Mobile: Replay** |
+| `src/screens/ProfileScreen.tsx` | **Màn hình Mobile: Profile** |
 
-Data: copy / import `../data/transactions.json` (use `transactions.sample.json` until the full file is ready).
+`metro.config.js` is pre-configured to watch `../data`, so `AppContext.tsx` reads directly from the shared `data/` folder. When `../data/transactions.json` (~300 records) is pushed, switch the import in `src/context/AppContext.tsx` from `transactions.sample.json` to `transactions.json`.
